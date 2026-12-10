@@ -1,1 +1,12 @@
-{"id":"sample-phd-opportunity","title":"PhD Opportunity in Medical AI (Sample)","type":"PhD","description":"Example recruitment record only. No real position is being advertised.","requirements":"Replace with approved qualifications and project details.","application":"Add the real application process and contact details before publishing.","date":"2025-10-01","image":"data/positions/sample-phd-opportunity/example-position.svg","status":"open","sample":true}
+{
+  "id": "sample-phd-opportunity",
+  "title": "PhD Opportunity in Medical AI (Sample)",
+  "type": "PhD",
+  "description": "Example recruitment record only. No real position is being advertised.",
+  "requirements": "Replace with approved qualifications and project details.",
+  "application": "Add the real application process and contact details before publishing.",
+  "date": "2025-10-01",
+  "image": "data/positions/sample-phd-opportunity/example-position.svg",
+  "status": "closed",
+  "sample": true
+}

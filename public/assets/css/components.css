@@ -1,4 +1,5 @@
-.site-header { position: sticky; z-index: 10; top: 0; height: 76px; border-bottom: 1px solid var(--line); background: var(--surface); }
+#site-header { height: 76px; }
+.site-header { position: sticky; z-index: 10; top: 0; height: 76px; border-bottom: 1px solid var(--line); background: var(--surface); view-transition-name: site-header; }
 .nav-wrap { display: flex; height: 100%; align-items: center; justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; color: var(--navy); font-weight: 800; }
 .brand-logo { display: block; width: 248px; height: auto; }

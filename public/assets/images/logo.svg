@@ -6,7 +6,8 @@
   </g>
   <g fill="#fff"><circle cx="18" cy="18" r="3.2"/><circle cx="47" cy="18" r="3.2"/><circle cx="18" cy="47" r="3.2"/><circle cx="47" cy="47" r="3.2"/></g>
   <path d="M29 21h6v8h8v6h-8v8h-6v-8h-8v-6h8z" fill="#fff"/>
-  <text x="75" y="42" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="750" letter-spacing="-.6">
-    <tspan fill="#0b2340">AI</tspan><tspan fill="#0b2340">Med</tspan><tspan fill="#087f8c">NexusLab</tspan>
+  <text x="75" y="30" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-.5">
+    <tspan fill="#17202a">AIMed</tspan><tspan fill="#087f8c">Nexus</tspan>
   </text>
+  <text x="77" y="52" fill="#17202a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="3.2">LABORATORY</text>
 </svg>

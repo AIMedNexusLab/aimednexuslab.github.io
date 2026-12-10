@@ -1,10 +1,13 @@
 {
   "name": "AIMedNexusLab",
-  "description": "An academic research laboratory connecting artificial intelligence and medicine.",
+  "description": "We bring AI researchers and medical experts together to tackle meaningful health challenges through rigorous, collaborative research.",
+  "homeTitle": "Artificial intelligence for better health.",
+  "homeSubtitle": "We bring AI researchers and medical experts together to tackle meaningful health challenges through rigorous, collaborative research.",
+  "heroImage": "assets/images/home/medical-ai-research-hero.png",
   "url": "https://aimednexuslab.github.io",
   "github": "https://github.com/AIMedNexusLab",
   "email": "",
   "address": "",
   "affiliation": "",
-  "navigation": ["Home", "Research & Projects", "People", "Publications", "News", "Join Us", "Contact"]
+  "navigation": ["Home", "Projects", "People", "Publications", "News", "Join Us", "Contact"]
 }
