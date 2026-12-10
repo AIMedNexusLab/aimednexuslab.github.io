@@ -1,0 +1,17 @@
+.site-header { position: sticky; z-index: 10; top: 0; height: 76px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.nav-wrap { display: flex; height: 100%; align-items: center; justify-content: space-between; }
+.brand { display: inline-flex; align-items: center; color: var(--navy); font-weight: 800; }
+.brand-logo { display: block; width: 248px; height: auto; }
+.primary-nav { display: flex; align-items: center; gap: 17px; }
+.primary-nav>a { padding: 10px 0; color: var(--muted); font-size: 13px; font-weight: 650; }
+.primary-nav>a:hover,.primary-nav>a[aria-current="page"] { color: var(--teal); }
+.primary-nav>a[aria-current="page"] { box-shadow: 0 2px var(--cyan); }
+.menu-toggle { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); cursor: pointer; }
+.menu-toggle { display: none; }
+.site-footer { padding: 34px 0 18px; background: var(--navy); color: #fff; }
+.footer-main { display: flex; align-items: center; gap: 32px; padding-bottom: 26px; }
+.brand-footer .brand-logo { width: 248px; }
+.footer-main>p { margin: 0; color: #d2e0e8; font-size: 14px; }
+.footer-github { margin-left: auto; color: #fff; font-size: 14px; font-weight: 700; }
+.footer-bottom { display: flex; justify-content: space-between; padding-top: 14px; border-top: 1px solid #40576c; color: #c4d5df; font-size: 12px; }
+.fallback-header { padding: 16px 5%; background: var(--navy); color: #fff; }
