@@ -1,0 +1,9 @@
+{
+  "id": "cardiac-mri-research",
+  "title": "Cardiac MRI Segmentation and Functional Quantification",
+  "summary": "Examines image analysis methods for segmenting cardiac structures and quantifying ventricular anatomy and function from MRI.",
+  "image": "data/projects/sample-clinical-notes/cardiac-mri-function.jpg",
+  "tags": ["Cardiac MRI", "Segmentation"],
+  "featured": true,
+  "order": 2
+}

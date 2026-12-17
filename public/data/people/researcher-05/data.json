@@ -1,0 +1,18 @@
+{
+  "id": "researcher-05",
+  "name": "Casey Lin",
+  "position": "Cardiovascular Imaging Researcher",
+  "category": "Researchers",
+  "memberType": "Research Network",
+  "interests": ["Coronary CTA", "Vascular segmentation"],
+  "bio": "Explores coronary artery reconstruction and quantitative analysis from CCTA.",
+  "photo": "",
+  "email": "",
+  "scholar": "",
+  "orcid": "",
+  "github": "",
+  "website": "",
+  "linkedin": "",
+  "status": "current",
+  "order": 5
+}

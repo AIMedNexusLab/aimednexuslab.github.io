@@ -8,15 +8,26 @@ const safeImageURL = value => /^(https?:\/\/|assets\/|data\/)/i.test(value || ""
 function renderCard(key, item) {
   const tags = (item.tags || []).map(tag => `<span class="tag">${escapeHTML(tag)}</span>`).join("");
   const sample = item.sample ? '<span class="sample-label">Sample · replace before launch</span>' : "";
-  const href = safeURL(item.url || item.paper || item.github || item.website);
+  const destination = item.url || item.paper || item.github || item.website;
+  const href = safeURL(destination);
   const title = escapeHTML(item.title || item.name || "Untitled");
   const summary = escapeHTML(item.summary || item.description || item.bio || "Details will be added soon.");
   const imagePath = safeImageURL(item.photo || item.image);
   const image = imagePath ? `<img class="card-image" src="${escapeHTML(imagePath)}" alt="${escapeHTML(title)}" loading="lazy">` : "";
+  if (key === "positions") {
+    const overview = escapeHTML(item.overview || summary);
+    const objectives = (Array.isArray(item.objectives) ? item.objectives : []).map(objective => `<li>${escapeHTML(objective)}</li>`).join("");
+    return `<article class="research-card position-card${image ? "" : " position-card-no-image"}">${image ? `<div class="position-card-media">${image}</div>` : ""}<div class="position-card-content"><h3>${title}</h3><section class="position-card-section"><h4>Project Overview</h4><p>${overview}</p></section>${objectives ? `<section class="position-card-section"><h4>Thesis Objectives</h4><ol>${objectives}</ol></section>` : ""}<section class="position-card-keywords"><h4>Keywords</h4><div class="tag-list">${tags}</div></section></div></article>`;
+  }
   if (key === "news") return `<article class="news-item"><time>${escapeHTML(item.date || "Date pending")}</time><div>${sample}${image}<h3>${title}</h3><p>${summary}</p>${tags}</div>${item.url ? `<a class="news-arrow" href="${href}" target="_blank" rel="noopener noreferrer" aria-label="Read ${title}">↗</a>` : ""}</article>`;
-  const meta = key === "people" ? [item.position, item.category, item.status].filter(Boolean).join(" · ") : key === "publications" ? [Array.isArray(item.authors) ? item.authors.join(", ") : item.authors, item.venue, item.year].filter(Boolean).join(" · ") : key === "projects" ? [item.area, item.status].filter(Boolean).join(" · ") : key === "positions" ? [item.type, item.status].filter(Boolean).join(" · ") : "";
+  const meta = key === "people" ? [item.position, item.category, item.status].filter(Boolean).join(" · ") : key === "publications" ? [Array.isArray(item.authors) ? item.authors.join(", ") : item.authors, item.venue, item.year].filter(Boolean).join(" · ") : key === "projects" ? [item.area, item.status].filter(Boolean).join(" · ") : "";
   const metaLine = meta ? `<p class="card-meta">${escapeHTML(meta)}</p>` : "";
-  return `<article class="research-card">${image}${sample}<div class="card-topline"><span class="card-index">${escapeHTML(String(item.order || "✳").padStart(2, "0"))}</span><span class="card-arrow" aria-hidden="true">↗</span></div><h3>${title}</h3>${metaLine}<p>${summary}</p><div class="tag-list">${tags}</div>${(item.url || item.paper || item.github || item.website) ? `<a class="card-link" href="${href}" target="_blank" rel="noopener noreferrer">Explore <span aria-hidden="true">→</span></a>` : ""}</article>`;
+  const cardArrow = (key !== "projects" && key !== "publications") || (key === "projects" && destination) ? '<span class="card-arrow" aria-hidden="true">↗</span>' : "";
+  const cardLink = destination ? `<a class="card-link" href="${href}" target="_blank" rel="noopener noreferrer">Explore <span aria-hidden="true">→</span></a>` : "";
+  const content = `${sample}<div class="card-topline"><span class="card-index">${escapeHTML(String(item.order || "✳").padStart(2, "0"))}</span>${cardArrow}</div><h3>${title}</h3>${metaLine}<p>${summary}</p><div class="tag-list">${tags}</div>${cardLink}`;
+  if (key === "projects") return `<article class="research-card project-card">${image ? `<div class="project-card-media">${image}</div>` : ""}<div class="project-card-content">${content}</div></article>`;
+  if (key === "publications") return `<article class="research-card publication-card">${image ? `<div class="publication-card-media">${image}</div>` : ""}<div class="publication-card-content">${content}</div></article>`;
+  return `<article class="research-card">${image}${content}</article>`;
 }
 
 function renderPeople(items) {
@@ -48,7 +59,7 @@ function renderPeople(items) {
       return `<article class="member-card">${image}<div class="member-info">${item.sample ? '<span class="sample-label">Sample profile</span>' : ""}<h3>${name}</h3><p class="member-position">${escapeHTML(item.position || group.slice(0,-1))}</p>${item.title ? `<p class="member-title">${escapeHTML(item.title)}</p>` : ""}${interests ? `<p class="member-interests">${interests}</p>` : ""}${bio ? `<p class="member-bio">${bio}</p>` : ""}</div><nav class="member-links" aria-label="${name} profile links">${links}${extraLinks}</nav></article>`;
     }).join("") : `<p class="member-empty">Member profiles will be added here.</p>`;
     const label = group;
-    return `<section class="member-group" aria-labelledby="members-${group.toLowerCase().replaceAll(" ","-")}"><div class="member-group-heading"><h2 id="members-${group.toLowerCase().replaceAll(" ","-")}">${label}</h2><span>${String(members.length).padStart(2,"0")}</span></div><div class="member-grid">${cards}</div></section>`;
+    return `<section class="member-group" aria-labelledby="members-${group.toLowerCase().replaceAll(" ","-")}"><div class="member-group-heading"><h2 id="members-${group.toLowerCase().replaceAll(" ","-")}">${label}</h2></div><div class="member-grid">${cards}</div></section>`;
   }).join("");
 }
 
@@ -68,6 +79,8 @@ export async function renderLists(root = document) {
       if (key === "positions") items = items.filter(item => item.status === "open" || item.sample);
       const limit = Number(element.dataset.limit || 0);
       if (limit) items = items.slice(0, limit);
+      const singleFeaturedProject = key === "projects" && element.dataset.featuredOnly === "true" && items.length === 1 && Boolean(safeImageURL(items[0].photo || items[0].image));
+      element.classList.toggle("is-single-featured", singleFeaturedProject);
       if (!items.length) {
         element.innerHTML = `<div class="empty-state"><span aria-hidden="true">✳</span><p>${emptyMessage(key)}</p></div>`;
         return;
@@ -106,13 +119,15 @@ async function renderSiteSettings(root) {
     if (emailLink) emailLink.hidden = true;
     if (emailLink && settings.email) {
       emailLink.href = `mailto:${settings.email}`;
-      emailLink.textContent = settings.email;
+      const emailLabel = emailLink.querySelector("[data-email-label]");
+      if (emailLabel) emailLabel.textContent = settings.email;
+      else emailLink.textContent = settings.email;
       emailLink.hidden = false;
     }
     const contactDetails = root.querySelector("[data-contact-details]");
     if (contactDetails) {
       const details = [settings.affiliation, settings.address].filter(Boolean);
-      contactDetails.textContent = details.length ? details.join(" · ") : "For research questions, student inquiries, or potential collaborations, contact the group through GitHub or email.";
+      contactDetails.textContent = details.length ? details.join(" · ") : "Email us for research, student, or collaboration inquiries. Visit GitHub to explore our projects and code.";
     }
     const description = settings.homeSubtitle || settings.description;
     if (description) {
@@ -136,4 +151,4 @@ function emptyMessage(key) {
   })[key] || "Content will be added here soon.";
 }
 
-export { escapeHTML };
+export { escapeHTML, renderCard, renderPeople };

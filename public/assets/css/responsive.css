@@ -1,6 +1,6 @@
 @media (max-width: 1050px) {
-  .primary-nav { gap: 11px; }
-  .primary-nav>a { font-size: 12px; }
+  .primary-nav { gap: 14px; }
+  .primary-nav>a { font-size: 13px; }
   .hero-mark { right: 10%; }
   .hero-orbit { right: -2%; }
   .intro-layout,.join-layout { gap: 40px; }
@@ -21,6 +21,7 @@
   .orbit-two { top: 28%; width: 420px; }
   .intro-layout,.join-layout { grid-template-columns: 1fr; gap: 24px; }
   .card-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .member-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 
 @media (max-width: 560px) {

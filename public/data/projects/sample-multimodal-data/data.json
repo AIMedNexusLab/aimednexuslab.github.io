@@ -1,0 +1,14 @@
+{
+  "id": "sample-multimodal-data",
+  "title": "Stroke Lesion Segmentation and Outcome Analysis",
+  "description": "Segments ischemic lesions on brain MRI and examines how imaging features relate to clinical outcomes.",
+  "image": "data/projects/sample-multimodal-data/stroke-lesion-segmentation.jpg",
+  "area": "Neuroimaging AI",
+  "github": "",
+  "paper": "",
+  "demo": "",
+  "website": "",
+  "tags": ["Stroke imaging", "Lesion segmentation"],
+  "featured": false,
+  "order": 6
+}

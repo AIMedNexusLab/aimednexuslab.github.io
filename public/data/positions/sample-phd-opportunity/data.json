@@ -1,12 +1,12 @@
 {
   "id": "sample-phd-opportunity",
-  "title": "PhD Opportunity in Medical AI (Sample)",
-  "type": "PhD",
-  "description": "Example recruitment record only. No real position is being advertised.",
-  "requirements": "Replace with approved qualifications and project details.",
-  "application": "Add the real application process and contact details before publishing.",
-  "date": "2025-10-01",
-  "image": "data/positions/sample-phd-opportunity/example-position.svg",
-  "status": "closed",
-  "sample": true
+  "title": "Early Alzheimer\u2019s Disease Prediction Using Multimodal Longitudinal Data",
+  "overview": "Alzheimer\u2019s disease progresses over time, so earlier detection can support timely care. This thesis will use longitudinal data from ADNI, combining MRI scans with cognitive assessments and clinical and demographic information. Rather than relying on a single baseline, it will examine how changes across repeated visits can improve risk estimation. Support includes guidance on dataset access and preparation, starter code for feature extraction and multimodal fusion, and regular research meetings.",
+  "objectives": [
+    "Predict whether a participant with mild cognitive impairment will convert to Alzheimer\u2019s disease within five years of a selected prediction point.",
+    "Estimate the likely time of disease onset using up to five years of historical multimodal data."
+  ],
+  "tags": ["Machine Learning for Medical Data", "Neuroimaging", "Longitudinal Analysis"],
+  "status": "open",
+  "order": 1
 }

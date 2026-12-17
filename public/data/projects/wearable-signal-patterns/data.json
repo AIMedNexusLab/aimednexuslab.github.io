@@ -1,0 +1,14 @@
+{
+  "id": "wearable-signal-patterns",
+  "title": "Coronary Artery Segmentation from CCTA",
+  "description": "Reconstructs coronary artery structures in coronary CT angiography and explores vessel segmentation and stenosis quantification.",
+  "image": "data/projects/wearable-signal-patterns/coronary-cta-segmentation.jpg",
+  "area": "Cardiovascular Imaging",
+  "github": "",
+  "paper": "",
+  "demo": "",
+  "website": "",
+  "tags": ["CCTA", "Vascular segmentation"],
+  "featured": false,
+  "order": 4
+}

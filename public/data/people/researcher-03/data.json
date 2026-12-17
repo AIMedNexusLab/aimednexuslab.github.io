@@ -1,0 +1,18 @@
+{
+  "id": "researcher-03",
+  "name": "Morgan Liu",
+  "position": "Computational Pathology Researcher",
+  "category": "Researchers",
+  "memberType": "Research Network",
+  "interests": ["Histopathology", "Tissue segmentation"],
+  "bio": "Explores computational pathology methods for tissue-region analysis.",
+  "photo": "",
+  "email": "",
+  "scholar": "",
+  "orcid": "",
+  "github": "",
+  "website": "",
+  "linkedin": "",
+  "status": "current",
+  "order": 3
+}

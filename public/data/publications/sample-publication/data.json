@@ -1,1 +1,9 @@
-{"id":"sample-publication","title":"An Example Study in Medical AI (Sample Record)","authors":["Example Author","Coauthor Name"],"venue":"Example Journal (replace with verified venue)","year":2025,"date":"2025-06-01","type":"Journal Article","doi":"","paper":"","pdf":"","code":"","dataset":"","image":"data/publications/sample-publication/example-paper.svg","bibtex":"","tags":["Clinical AI","Example"],"featured":true,"order":1,"sample":true}
+{
+  "id": "sample-publication",
+  "title": "Brain MRI-Based Cognitive Impairment Assessment",
+  "summary": "Explores structural MRI features and computational methods for assessing cognitive status, with an emphasis on interpretable image analysis.",
+  "image": "data/projects/sample-open-benchmark/brain-mri-cognitive-impairment.jpg",
+  "tags": ["Brain MRI", "Cognitive assessment"],
+  "featured": true,
+  "order": 1
+}

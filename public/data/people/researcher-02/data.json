@@ -1,0 +1,18 @@
+{
+  "id": "researcher-02",
+  "name": "Riley Zhang",
+  "position": "Cardiac Imaging Researcher",
+  "category": "Researchers",
+  "memberType": "Research Network",
+  "interests": ["Cardiac MRI", "Image segmentation"],
+  "bio": "Studies cardiac MRI segmentation and quantitative analysis of heart function.",
+  "photo": "",
+  "email": "",
+  "scholar": "",
+  "orcid": "",
+  "github": "",
+  "website": "",
+  "linkedin": "",
+  "status": "current",
+  "order": 2
+}

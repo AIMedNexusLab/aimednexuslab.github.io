@@ -1,0 +1,9 @@
+{
+  "id": "computational-pathology-study",
+  "title": "Computational Pathology for Tumor Region Characterization",
+  "summary": "Explores computational approaches to identifying tumor regions and describing tissue patterns in histopathology images.",
+  "image": "data/projects/biomedical-knowledge-graph/pathology-slide-analysis.jpg",
+  "tags": ["Histopathology", "Computational pathology"],
+  "featured": true,
+  "order": 3
+}

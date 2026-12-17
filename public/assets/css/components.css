@@ -3,8 +3,8 @@
 .nav-wrap { display: flex; height: 100%; align-items: center; justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; color: var(--navy); font-weight: 800; }
 .brand-logo { display: block; width: 248px; height: auto; }
-.primary-nav { display: flex; align-items: center; gap: 17px; }
-.primary-nav>a { padding: 10px 0; color: var(--muted); font-size: 13px; font-weight: 650; }
+.primary-nav { display: flex; align-items: center; gap: 18px; }
+.primary-nav>a { padding: 10px 0; color: var(--muted); font-size: 14px; font-weight: 650; }
 .primary-nav>a:hover,.primary-nav>a[aria-current="page"] { color: var(--teal); }
 .primary-nav>a[aria-current="page"] { box-shadow: 0 2px var(--cyan); }
 .menu-toggle { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); cursor: pointer; }

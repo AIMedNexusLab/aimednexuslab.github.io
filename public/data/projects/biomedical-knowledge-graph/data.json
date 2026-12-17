@@ -1,0 +1,14 @@
+{
+  "id": "biomedical-knowledge-graph",
+  "title": "Tumor Region Segmentation in Histopathology Slides",
+  "description": "Analyzes whole-slide histopathology images, with a focus on tissue-region segmentation and quantitative characterization of cellular morphology.",
+  "image": "data/projects/biomedical-knowledge-graph/pathology-slide-analysis.jpg",
+  "area": "Computational Pathology",
+  "github": "",
+  "paper": "",
+  "demo": "",
+  "website": "",
+  "tags": ["Histopathology", "Tissue segmentation"],
+  "featured": true,
+  "order": 3
+}

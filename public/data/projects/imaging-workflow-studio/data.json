@@ -1,0 +1,14 @@
+{
+  "id": "imaging-workflow-studio",
+  "title": "Pulmonary Nodule Detection and Segmentation",
+  "description": "Detects and segments pulmonary nodules in chest CT, supporting quantitative analysis of nodule size and imaging features.",
+  "image": "data/projects/imaging-workflow-studio/pulmonary-nodule-ct.jpg",
+  "area": "Thoracic Imaging AI",
+  "github": "",
+  "paper": "",
+  "demo": "",
+  "website": "",
+  "tags": ["Chest CT", "Nodule analysis"],
+  "featured": false,
+  "order": 5
+}

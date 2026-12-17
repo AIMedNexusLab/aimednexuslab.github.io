@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <!-- Live Server reloads pages on file writes. Only run our own editor modules here. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>网站内容编辑 · AIMedNexusLab</title>
+  <link rel="icon" href="../public/assets/images/favicon.svg">
+  <link rel="stylesheet" href="../public/assets/css/style.css">
+  <link rel="stylesheet" href="editor.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell mast-row">
+      <a href="../public/" target="_blank" rel="noopener"><img src="../public/assets/images/logo.svg" width="208" alt="AIMedNexusLab 首页"></a>
+      <h1>内容编辑</h1>
+      <div class="connection">
+        <span id="destination">首次保存时，请选择项目根目录</span>
+        <button type="button" id="connect" class="action">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+          <span>连接项目文件夹</span>
+        </button>
+      </div>
+    </div>
+    <nav class="shell categories" id="categories" aria-label="内容分类"></nav>
+  </header>
+  <main class="shell">
+    <p id="notice" role="status" hidden></p>
+    <div class="toolbar">
+      <div>
+        <h2 id="heading">正在读取网站内容…</h2>
+        <span id="count"></span>
+      </div>
+      <div>
+        <a class="view-page" href="../public/" id="page-link" target="_blank" rel="noopener">查看网站页面 <span aria-hidden="true">↗</span></a>
+        <button type="button" id="create" class="action primary" disabled>＋ 新增</button>
+      </div>
+    </div>
+    <p id="error" role="alert" hidden></p>
+    <div class="workspace" id="workspace" hidden>
+      <aside class="panel library" aria-label="已有内容">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg>
+          <input type="search" id="query" aria-label="搜索当前分类" placeholder="搜索名称或关键词">
+        </label>
+        <div id="records"></div>
+        <button type="button" id="reload" class="subtle">重新读取</button>
+      </aside>
+      <p class="panel" id="empty" hidden>当前分类暂无内容，点击“新增”即可开始填写。</p>
+      <div id="detail">
+        <form class="panel" id="form" autocomplete="off">
+          <header class="panel-title">
+            <h3 id="mode">编辑内容</h3>
+            <span id="status" role="status"></span>
+          </header>
+          <div id="fields"></div>
+          <footer class="form-actions">
+            <button type="button" id="remove" class="subtle danger">从网站移除</button>
+            <button type="button" class="action" id="reset">取消更改</button>
+            <button type="submit" class="action primary" id="save">保存到本地</button>
+          </footer>
+          <span id="feedback" role="status"></span>
+        </form>
+        <section class="preview" aria-labelledby="preview-title">
+          <header class="panel-title">
+            <h3 id="preview-title">卡片预览</h3>
+            <button type="button" id="expand" class="subtle">放大查看</button>
+          </header>
+          <div id="preview" class="card-view" lang="en" inert></div>
+          <p id="hint"></p>
+        </section>
+      </div>
+    </div>
+    <div id="undo-bar" role="status" hidden>
+      <span id="removed-name"></span>
+      <button type="button" id="undo" class="subtle">撤销移除</button>
+      <button type="button" id="dismiss" aria-label="关闭撤销提示">✕</button>
+    </div>
+  </main>
+  <dialog id="viewer" aria-label="卡片预览">
+    <header class="panel-title"><h3>卡片预览</h3><button type="button" id="close" class="subtle">关闭</button></header>
+    <div id="large-preview" class="card-view" lang="en" inert></div>
+  </dialog>
+  <noscript>请启用 JavaScript 并从本地预览地址打开编辑页。</noscript>
+</body>
+</html>

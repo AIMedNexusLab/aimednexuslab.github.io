@@ -1,1 +1,8 @@
-﻿["sample-open-benchmark"]
+[
+  "sample-open-benchmark",
+  "sample-clinical-notes",
+  "biomedical-knowledge-graph",
+  "wearable-signal-patterns",
+  "imaging-workflow-studio",
+  "sample-multimodal-data"
+]

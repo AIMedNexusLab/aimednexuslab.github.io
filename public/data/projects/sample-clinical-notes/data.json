@@ -1,0 +1,14 @@
+{
+  "id": "sample-clinical-notes",
+  "title": "Cardiac MRI Segmentation and Function Analysis",
+  "description": "Segments cardiac chambers from MRI scans and quantifies structural measures such as ventricular volume and ejection fraction.",
+  "image": "data/projects/sample-clinical-notes/cardiac-mri-function.jpg",
+  "area": "Cardiac Imaging AI",
+  "github": "",
+  "paper": "",
+  "demo": "",
+  "website": "",
+  "tags": ["Cardiac MRI", "Segmentation"],
+  "featured": true,
+  "order": 2
+}

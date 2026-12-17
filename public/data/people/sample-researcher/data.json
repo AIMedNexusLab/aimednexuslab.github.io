@@ -1,14 +1,11 @@
 ﻿{
     "id":  "sample-researcher",
-    "name":  "Alex Researcher (Sample)",
-    "position":  "Research Assistant",
-    "category":  "Students",
-    "interests":  [
-                      "Medical Imaging AI",
-                      "Trustworthy AI"
-                  ],
-    "bio":  "Example profile only. Replace with an approved biography before publishing real team information.",
-    "photo":  "data/people/sample-researcher/example-profile.svg",
+    "name":  "Alex Chen",
+    "position":  "Neuroimaging Researcher",
+    "category":  "Researchers",
+    "interests":  ["Brain MRI", "Cognitive assessment"],
+    "bio":  "Explores AI methods for brain MRI analysis and cognitive assessment.",
+    "photo":  "",
     "email":  "",
     "scholar":  "",
     "orcid":  "",
@@ -16,7 +13,6 @@
     "website":  "",
     "status":  "current",
     "order":  1,
-    "sample":  true,
-    "memberType":  "Students",
+    "memberType":  "Research Network",
     "linkedin":  ""
 }
